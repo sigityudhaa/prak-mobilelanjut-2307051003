@@ -11,7 +11,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Sigit Yudhanto ramadan-2307051003',
+      title: 'Sigit Yudhanto-2307051003',
       theme: ThemeData(
         // This is the theme of your application.
         //
